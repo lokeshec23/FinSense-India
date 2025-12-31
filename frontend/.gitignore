@@ -1,0 +1,4 @@
+/.venv_finsense
+
+node_modules
+.env
